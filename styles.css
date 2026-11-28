@@ -355,9 +355,9 @@ pre .n { color: #d7a6ff; }
 .l-block > h2 .serif { color: var(--papaya); display: block; }
 .l-body { grid-column: 6 / -1; display: grid; gap: 20px; }
 .l-body p { max-width: 62ch; }
-.l-list li { display: grid; grid-template-columns: minmax(150px, 14vw) 1fr; gap: var(--gap); padding: 22px 0; border-top: 1.5px solid #cfcdc2; }
+.l-list li { display: grid; grid-template-columns: minmax(210px, 17vw) 1fr; gap: var(--gap); padding: 22px 0; border-top: 1.5px solid #cfcdc2; }
 .l-list li:first-child { border-top: 0; padding-top: 0; }
-.l-list b { font: 800 1.25rem/1.1 var(--sans); font-stretch: 112%; text-transform: uppercase; }
+.l-list b { overflow-wrap: anywhere; font: 800 1.25rem/1.1 var(--sans); font-stretch: 112%; text-transform: uppercase; }
 .l-figure { display: grid; gap: 12px; }
 .l-figure figcaption { color: var(--muted); font-size: .9375rem; max-width: 62ch; }
 figcaption code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; }

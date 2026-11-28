@@ -207,14 +207,13 @@
   <section class="learning-teaser dark" aria-labelledby="learn-h">
     <div class="lt-text">
       <p class="tiny">Currently learning</p>
-      <h2 id="learn-h" class="title"><a class="title-link" href="learning.html"><span class="serif">Learning</span> <span class="sans">Rust</span></a></h2>
-      <p>I'm teaching myself Rust, a programming language built to be as fast as C++ while catching whole classes of bugs before the program ever runs. Here's what I'm learning and the code I'm writing as I go.</p>
+      <h2 id="learn-h" class="title"><a class="title-link" href="learning.html"><span class="serif">Learning</span> <span class="sans">Julia</span></a></h2>
+      <p>I'm teaching myself Julia, a programming language built for math, data and economics. It reads like the math on paper but runs fast enough for real number crunching. Here's what I'm learning and the code I'm writing as I go.</p>
     </div>
-    <pre class="lt-code" aria-label="A short Rust program"><code><span class="k">fn</span> <span class="f">main</span>() {
-    <span class="k">let</span> name = <span class="t">String</span>::from(<span class="s">"Harshan"</span>);
-    <span class="k">let</span> owner = name; <span class="c">// ownership moves</span>
-    <span class="f">println!</span>(<span class="s">"Hi, I'm {owner}"</span>);
-}</code></pre>
+    <pre class="lt-code" aria-label="A short Julia program"><code>rates = [<span class="n">0.03</span>, <span class="n">0.05</span>, <span class="n">0.07</span>]
+growth = <span class="n">1000</span> .* (<span class="n">1</span> .+ rates) .^ <span class="n">10</span>
+<span class="f">println</span>(<span class="f">round.</span>(growth, digits=<span class="n">2</span>))
+<span class="c"># [1343.92, 1628.89, 1967.15]</span></code></pre>
   </section>
 
   <!-- ============ ON TRACK / ON THE PITCH ============ -->
