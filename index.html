@@ -39,7 +39,7 @@
     <li><a href="#awards"><span class="serif">My</span> Awards</a></li>
     <li><a href="#projects"><span class="serif">Things</span> I made</a></li>
     <li><a href="#carnival"><span class="serif">Carnival</span> 2026</a></li>
-    <li><a href="learning.html"><span class="serif">Now</span> Learning</a></li>
+    <li><a href="#learning"><span class="serif">Now</span> Learning</a></li>
     <li><a href="#sport"><span class="serif">On</span> Track</a></li>
     <li><a href="#resume"><span class="serif">My</span> Résumé</a></li>
     <li><a href="#contact"><span class="serif">Say</span> Hello</a></li>
@@ -203,17 +203,15 @@
     </figure>
   </section>
 
-  <!-- ============ CURRENTLY LEARNING (teaser) ============ -->
-  <section class="learning-teaser dark" aria-labelledby="learn-h">
+  <!-- ============ CURRENTLY LEARNING ============ -->
+  <section class="learning-teaser dark" id="learning" aria-labelledby="learn-h">
     <div class="lt-text">
       <p class="tiny">Currently learning</p>
-      <h2 id="learn-h" class="title"><a class="title-link" href="learning.html"><span class="serif">Learning</span> <span class="sans">Julia</span></a></h2>
-      <p>I'm teaching myself Julia, a programming language built for math, data and economics. It reads like the math on paper but runs fast enough for real number crunching. Here's what I'm learning and the code I'm writing as I go.</p>
+      <h2 id="learn-h" class="title"><span class="serif">Learning</span> <span class="sans">Julia</span></h2>
+      <p>I'm teaching myself Julia, a programming language built for math, data and economics. Here's my first program.</p>
     </div>
-    <pre class="lt-code" aria-label="A short Julia program"><code>rates = [<span class="n">0.03</span>, <span class="n">0.05</span>, <span class="n">0.07</span>]
-growth = <span class="n">1000</span> .* (<span class="n">1</span> .+ rates) .^ <span class="n">10</span>
-<span class="f">println</span>(<span class="f">round.</span>(growth, digits=<span class="n">2</span>))
-<span class="c"># [1343.92, 1628.89, 1967.15]</span></code></pre>
+    <pre class="lt-code" aria-label="A short Julia program"><code><span class="f">println</span>(<span class="s">"Hi, my name is Harshan"</span>)
+<span class="c"># Hi, my name is Harshan</span></code></pre>
   </section>
 
   <!-- ============ ON TRACK / ON THE PITCH ============ -->
