@@ -208,10 +208,28 @@
     <div class="lt-text">
       <p class="tiny">Currently learning</p>
       <h2 id="learn-h" class="title"><span class="serif">Learning</span> <span class="sans">Julia</span></h2>
-      <p>I'm teaching myself Julia, a programming language built for math, data and economics. Here's my first program.</p>
+      <p>I'm teaching myself Julia, a programming language built for math, data and economics. Here's a small program: it introduces me, then solves a supply and demand market for its equilibrium price.</p>
     </div>
-    <pre class="lt-code" aria-label="A short Julia program"><code><span class="f">println</span>(<span class="s">"Hi, my name is Harshan"</span>)
-<span class="c"># Hi, my name is Harshan</span></code></pre>
+    <pre class="lt-code" aria-label="A short Julia program"><code><span class="k">struct</span> <span class="t">Student</span>
+    name::<span class="t">String</span>
+    interests::<span class="t">Vector</span>{<span class="t">String</span>}
+<span class="k">end</span>
+
+<span class="c"># Supply and demand: Q = 100 - 2P and Q = 20 + 2P</span>
+<span class="f">equilibrium</span>() = [<span class="n">1</span> <span class="n">2</span>; <span class="n">1</span> <span class="n">-2</span>] \ [<span class="n">100</span>, <span class="n">20</span>]
+
+<span class="k">function</span> <span class="f">introduce</span>(s::<span class="t">Student</span>)
+    <span class="f">println</span>(<span class="s">"Hi, my name is $(s.name)"</span>)
+    <span class="f">println</span>(<span class="s">"I'm into "</span>, <span class="f">join</span>(s.interests, <span class="s">", "</span>, <span class="s">" and "</span>))
+    Q, P = <span class="f">equilibrium</span>()
+    <span class="f">println</span>(<span class="s">"Market clears at price $P, quantity $Q"</span>)
+<span class="k">end</span>
+
+<span class="f">introduce</span>(<span class="t">Student</span>(<span class="s">"Harshan"</span>, [<span class="s">"finance"</span>, <span class="s">"economics"</span>, <span class="s">"Julia"</span>]))
+
+<span class="c"># Hi, my name is Harshan</span>
+<span class="c"># I'm into finance, economics and Julia</span>
+<span class="c"># Market clears at price 20.0, quantity 60.0</span></code></pre>
   </section>
 
   <!-- ============ ON TRACK / ON THE PITCH ============ -->
